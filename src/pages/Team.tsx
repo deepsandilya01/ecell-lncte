@@ -35,7 +35,7 @@ const Team = () => {
           id: 'president', 
           name: 'Sarvesh Kumar', 
           role: 'President & Lead', 
-          image: '/team/hero-bg.jpg',
+              image: '/team/Sarvesh%20Kumar.png',
           email: 'sarvesh.kumar@ecell.com',
           linkedin: 'https://linkedin.com/in/sarvesh-kumar'
         },
@@ -200,7 +200,7 @@ const Team = () => {
                           id: 'content-2', 
                           name: 'Saloni Nema', 
                           role: 'Photographer',
-                          image: '/team/TanuAgrawalnew.PNG',
+                          image: '/team/Saloni_Nema.jpg',
                           email: 'saloni.nema@ecell.com',
                           linkedin: 'https://linkedin.com/in/saloni-nema'
                         },
@@ -213,7 +213,7 @@ const Team = () => {
                           id: 'tech-1', 
                           name: 'Ajitesh Vishwakarma', 
                           role: 'Technical Team', 
-                          image: '/team/IMG_20250607_141840.jpg',
+                          image: '/team/Ajitesh_Vishwakarma.jpg',
                           email: 'ajitesh.vishwakarma@ecell.com',
                           linkedin: 'https://linkedin.com/in/ajitesh-vishwakarma'
                         },
@@ -239,7 +239,7 @@ const Team = () => {
                                   id: 'log-2', 
                                   name: 'Vedant Sah', 
                                   role: 'Logistic & Event Team',
-                                  image: '/team/VedantShah.HEIC',
+                                  image: '/team/vedant%20shah.png',
                                   email: 'vedant.sah@ecell.com',
                                   linkedin: 'https://linkedin.com/in/vedant-sah'
                                 },
@@ -542,7 +542,7 @@ const Team = () => {
                   id: 'president', 
                   name: 'Sarvesh Kumar', 
                   role: 'President & Lead', 
-                  image: '/team/hero-bg.jpg',
+                  image: '/team/Sarvesh%20Kumar.png',
                   email: 'sarvesh.kumar@ecell.com',
                   linkedin: 'https://linkedin.com/in/sarvesh-kumar'
                 }, true)}
@@ -596,7 +596,7 @@ const Team = () => {
                 id: 'tech-1', 
                 name: 'Ajitesh Vishwakarma', 
                 role: 'Technical Team', 
-                image: '/team/IMG_20250607_141840.jpg',
+                image: '/team/Ajitesh_Vishwakarma.jpg',
                 email: 'ajitesh.vishwakarma@ecell.com',
                 linkedin: 'https://linkedin.com/in/ajitesh-vishwakarma'
               })}
@@ -647,7 +647,7 @@ const Team = () => {
                 id: 'log-2', 
                 name: 'Vedant Sah', 
                 role: 'Logistic & Event Team',
-                image: '/team/VedantShah.HEIC',
+                image: '/team/vedant%20shah.png',
                 email: 'vedant.sah@ecell.com',
                 linkedin: 'https://linkedin.com/in/vedant-sah'
               })}
@@ -699,6 +699,7 @@ const Team = () => {
                 id: 'photographer', 
                 name: 'Saloni Nema', 
                 role: 'Photographer',
+                image: '/team/Saloni_Nema.jpg',
                 email: 'saloni.nema@ecell.com',
                 linkedin: 'https://linkedin.com/in/saloni-nema'
               })}

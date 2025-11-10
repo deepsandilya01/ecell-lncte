@@ -22,6 +22,7 @@ const PrivacyPolicy = () => {
               <li>Data Security: We use secure encryption and trusted payment gateways.</li>
               <li>Opt-Out: You can unsubscribe from promotional emails anytime.</li>
               <li>Contact: For any privacy concerns, email us.</li>
+              <li>Refund Policy: WE do not provide any refunds </li>
             </ul>
             <Button onClick={() => navigate(-1)}>Go Back</Button>
           </div>

@@ -35,7 +35,7 @@ const Team = () => {
           id: 'president', 
           name: 'Sarvesh Kumar', 
           role: 'President & Lead', 
-              image: '/team/Sarvesh%20Kumar.png',
+          image: '/team/Sarvesh%20Kumar.png',
           email: 'sarvesh.kumar@ecell.com',
           linkedin: 'https://linkedin.com/in/sarvesh-kumar'
         },
@@ -48,6 +48,7 @@ const Team = () => {
               id: 'vp', 
               name: 'Vraddhi Srivastava', 
               role: 'Vice President',
+              image: '/team/IMG-20250526-WA0008.jpg', 
               email: 'vraddhi.srivastava@ecell.com',
               linkedin: 'https://linkedin.com/in/vraddhi-srivastava'
             },
@@ -58,11 +59,11 @@ const Team = () => {
                 title: 'Treasurer',
                 person: { 
                   id: 'treasurer', 
-                  name: 'Adarsh Patidar', 
+                  name: 'Deep Sandilya', 
                   role: 'Treasurer', 
-                  image: '/team/IMG-20231109-WA0026 - Adarsh Patidar.jpg',
-                  email: 'adarsh.patidar@ecell.com',
-                  linkedin: 'https://linkedin.com/in/adarsh-patidar'
+                  image: 'public/team/WhatsApp Image 2025-11-10 at 12.44.04_bf0fa81c.jpg',
+                  email: 'deepandilya23@gmail.com',
+                  linkedin: 'https://www.linkedin.com/in/deep-sandilya-097662323'
                 },
                 level: 3,
                 children: [
@@ -200,7 +201,7 @@ const Team = () => {
                           id: 'content-2', 
                           name: 'Saloni Nema', 
                           role: 'Photographer',
-                          image: '/team/Saloni_Nema.jpg',
+                        image: '/team/Saloni%20nema%20.jpg',
                           email: 'saloni.nema@ecell.com',
                           linkedin: 'https://linkedin.com/in/saloni-nema'
                         },
@@ -213,7 +214,7 @@ const Team = () => {
                           id: 'tech-1', 
                           name: 'Ajitesh Vishwakarma', 
                           role: 'Technical Team', 
-                          image: '/team/Ajitesh_Vishwakarma.jpg',
+                          image: '/team/ajitesh_vishwakarma.jpg',
                           email: 'ajitesh.vishwakarma@ecell.com',
                           linkedin: 'https://linkedin.com/in/ajitesh-vishwakarma'
                         },
@@ -260,7 +261,7 @@ const Team = () => {
                   id: 'exec-2', 
                   name: 'Harsh Gupta', 
                   role: 'Executive', 
-                  image: '/team/IMG20250815164131 - Harsh Gupta.jpg',
+                  image: '/team/WhatsApp%20Image%202025-11-10%20at%2015.29.46_ed256f51.jpg',
                   email: 'harsh.gupta@ecell.com',
                   linkedin: 'https://linkedin.com/in/harsh-gupta'
                 },
@@ -325,6 +326,7 @@ const Team = () => {
                               id: 'ops-2', 
                               name: 'Devansh Shrivastava', 
                               role: 'Operation & Sponsorship Team',
+                              image: '/team/devansh%20shrivastava1.jpg',
                               email: 'devansh.shrivastava@ecell.com',
                               linkedin: 'https://linkedin.com/in/devansh-shrivastava'
                             },
@@ -556,6 +558,7 @@ const Team = () => {
                   id: 'vp', 
                   name: 'Vraddhi Srivastava', 
                   role: 'Vice President',
+                  image: '/team/IMG-20250526-WA0008.jpg',
                   email: 'vraddhi.srivastava@ecell.com',
                   linkedin: 'https://linkedin.com/in/vraddhi-srivastava'
                 }, true)}
@@ -576,11 +579,11 @@ const Team = () => {
               {/* Treasury */}
               {renderTeamCard({ 
                 id: 'treasurer', 
-                name: 'Adarsh Patidar', 
+                name: 'Deep Sandilya', 
                 role: 'Treasurer', 
-                image: '/team/IMG-20231109-WA0026 - Adarsh Patidar.jpg',
-                email: 'adarsh.patidar@ecell.com',
-                linkedin: 'https://linkedin.com/in/adarsh-patidar'
+                image: '/team/WhatsApp%20Image%202025-11-10%20at%2012.44.04_bf0fa81c.jpg',
+                email: 'deepandilya23@gmail.com',
+                linkedin: 'https://www.linkedin.com/in/deep-sandilya-097662323'
               })}
               {/* Social Media Team */}
               {renderTeamCard({ 
@@ -596,7 +599,7 @@ const Team = () => {
                 id: 'tech-1', 
                 name: 'Ajitesh Vishwakarma', 
                 role: 'Technical Team', 
-                image: '/team/Ajitesh_Vishwakarma.jpg',
+                image: '/team/ajitesh_vishwakarma.jpg',
                 email: 'ajitesh.vishwakarma@ecell.com',
                 linkedin: 'https://linkedin.com/in/ajitesh-vishwakarma'
               })}
@@ -630,7 +633,7 @@ const Team = () => {
                 id: 'exec-2', 
                 name: 'Harsh Gupta', 
                 role: 'Executive', 
-                image: '/team/IMG20250815164131 - Harsh Gupta.jpg',
+                image: '/team/WhatsApp%20Image%202025-11-10%20at%2015.29.46_ed256f51.jpg',
                 email: 'harsh.gupta@ecell.com',
                 linkedin: 'https://linkedin.com/in/harsh-gupta'
               })}
@@ -699,7 +702,7 @@ const Team = () => {
                 id: 'photographer', 
                 name: 'Saloni Nema', 
                 role: 'Photographer',
-                image: '/team/Saloni_Nema.jpg',
+                image: '/team/saloni.jpg',
                 email: 'saloni.nema@ecell.com',
                 linkedin: 'https://linkedin.com/in/saloni-nema'
               })}
@@ -716,6 +719,7 @@ const Team = () => {
                 id: 'ops-2', 
                 name: 'Devansh Shrivastava', 
                 role: 'Operation & Sponsorship Team',
+                image: '/team/devansh%20shrivastava1.jpg',
                 email: 'devansh.shrivastava@ecell.com',
                 linkedin: 'https://linkedin.com/in/devansh-shrivastava'
               })}
